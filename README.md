@@ -4,40 +4,24 @@
 
 All of them need Alfred with the [Powerpack](https://www.alfredapp.com/powerpack/).
 
-| Workflow | Keyword | What it does |
-|---|---|---|
-| [Chrome Bookmarks](https://github.com/duanemay/alfred-workflow-chrome-bookmarks) | `bm` | Searches your Chrome bookmarks across every Chrome profile, with each profile's icon |
-| [Currency Converter](https://github.com/duanemay/alfred3-workflow-CurrencyConvert) | `cy` | Converts about 150 currencies and the cryptocurrencies Coinbase lists; no API key needed |
-| [EggTimer 2](https://github.com/duanemay/EggTimer2) | `timer` | Timers, alarms and repeating reminders with notifications |
+| Workflow | Keyword | What it does | Download |
+|---|---|---|---|
+| [Chrome Bookmarks](https://github.com/duanemay/alfred-workflow-chrome-bookmarks) | `bm` | Searches your Chrome bookmarks across every Chrome profile, with each profile's icon | [Chrome&nbsp;Bookmarks.alfredworkflow](https://github.com/duanemay/alfred-workflow-chrome-bookmarks/releases/latest/download/Chrome.Bookmarks.alfredworkflow) |
+| [Currency Converter](https://github.com/duanemay/alfred3-workflow-CurrencyConvert) | `cy` | Converts about 150 currencies and the cryptocurrencies Coinbase lists; no API key needed | [Currency&nbsp;Converter.alfredworkflow](https://github.com/duanemay/alfred3-workflow-CurrencyConvert/releases/latest/download/Currency.Converter.alfredworkflow) |
+| [EggTimer 2](https://github.com/duanemay/EggTimer2) | `timer` | Timers, alarms and repeating reminders with notifications | [EggTimer&nbsp;2.alfredworkflow](https://github.com/duanemay/EggTimer2/releases/latest/download/EggTimer.2.alfredworkflow) |
 
 ## Install
 
-Chrome Bookmarks and Currency Converter need `/usr/bin/python3`, which comes with Apple's Command Line Tools (`xcode-select --install`). Each has a build script:
+1. Download the workflow's `.alfredworkflow` file from the table above.
+2. Double-click it. Alfred opens and asks you to import the workflow.
 
-```bash
-git clone https://github.com/duanemay/alfred-workflow-chrome-bookmarks.git
-cd alfred-workflow-chrome-bookmarks
-./build.sh
-open "Chrome Bookmarks.alfredworkflow"
-```
+To update, download the newer file and double-click it again. Alfred offers to replace the old version and keeps your settings. Each repo's Releases page lists every version.
 
-```bash
-git clone https://github.com/duanemay/alfred3-workflow-CurrencyConvert.git
-cd alfred3-workflow-CurrencyConvert
-./build.sh
-open "Currency Converter.alfredworkflow"
-```
+Chrome Bookmarks and Currency Converter run on `/usr/bin/python3`, which comes with Apple's Command Line Tools. If macOS asks to install them the first time you use the workflow, say yes, or run `xcode-select --install`.
 
-EggTimer 2 has no build script. An `.alfredworkflow` file is a zip of the workflow folder, so:
+### Build from source
 
-```bash
-git clone https://github.com/duanemay/EggTimer2.git
-cd EggTimer2
-zip -qr ../EggTimer2.alfredworkflow . -x '.git/*'
-open ../EggTimer2.alfredworkflow
-```
-
-Alfred opens and asks you to import the workflow. To update one later, `git pull` in its folder and run the same steps again; Alfred offers to replace the old version and keeps your settings.
+To change a workflow, clone its repo. Chrome Bookmarks and Currency Converter have a `build.sh` that makes the `.alfredworkflow` file. For EggTimer 2, zip the folder yourself: `zip -qr ../EggTimer2.alfredworkflow . -x '.git/*'`.
 
 ## Credits
 
